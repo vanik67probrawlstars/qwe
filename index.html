@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кафе "Уют" - Меню, интерьер, бронирование</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="nav-container">
+        <div class="logo">🍽 Кафе "Уют"</div>
+        <ul class="nav-links">
+            <li><a href="#menu">Меню</a></li>
+            <li><a href="#gallery">Интерьер</a></li>
+            <li><a href="#contact">Контакты</a></li>
+            <li><a href="#booking">Бронирование</a></li>
+        </ul>
+    </div>
+</header>
+
+<div class="hero">
+    <h1>Домашняя кухня и уют</h1>
+    <p>Вкусные обеды, ароматный кофе и тёплая атмосфера. Забронируйте столик!</p>
+    <a href="#booking" class="btn">Забронировать столик</a>
+</div>
+
+<!-- Секция Меню и цены -->
+<section id="menu">
+    <div class="container">
+        <h2>📖 Наше меню</h2>
+        <div class="menu-grid" id="menuGrid"></div>
+    </div>
+</section>
+
+<!-- Секция Интерьер -->
+<section id="gallery" class="gallery-section">
+    <div class="container">
+        <h2>🖼 Интерьер</h2>
+        <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+</section>
+
+<!-- Контакты + бронирование -->
+<section id="contact" class="contact-booking">
+    <div class="container">
+        <div class="two-columns">
+            <!-- Контактная информация -->
+            <div class="info">
+                <h3>📍 Контакты</h3>
+                <p><strong>Адрес:</strong> г. Москва, ул. Центральная, 12</p>
+                <p><strong>Телефон:</strong> +7 (999) 123-45-67</p>
+                <p><strong>Email:</strong> cafe.uyt@example.com</p>
+                <p><strong>Часы работы:</strong> Пн-Вс: 11:00 - 23:00</p>
+                <p><strong>Instagram:</strong> @cafe_uyt</p>
+            </div>
+
+            <!-- Форма бронирования -->
+            <div class="booking-form" id="booking">
+                <h3>📅 Бронирование столика</h3>
+                <form id="reserveForm">
+                    <div class="form-group">
+                        <label>Ваше имя *</label>
+                        <input type="text" id="name" placeholder="Анна" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Телефон *</label>
+                        <input type="tel" id="phone" placeholder="+7 999 123 45 67" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Дата *</label>
+                        <input type="date" id="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Время *</label>
+                        <select id="time" required>
+                            <option value="">Выберите время</option>
+                            <option>12:00</option>
+                            <option>13:00</option>
+                            <option>14:00</option>
+                            <option>15:00</option>
+                            <option>18:00</option>
+                            <option>19:00</option>
+                            <option>20:00</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Количество гостей</label>
+                        <input type="number" id="guests" value="2" min="1" max="8">
+                    </div>
+                    <div class="form-group">
+                        <label>Пожелания</label>
+                        <textarea id="notes" rows="2" placeholder="Окно, детский стул..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-block">Отправить бронь</button>
+                    <div id="formMessage"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>Кафе "Уют" — Ваше любимое место для отдыха</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

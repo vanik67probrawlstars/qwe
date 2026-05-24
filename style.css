@@ -1,0 +1,310 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #fef7e8;
+    color: #2c2c2c;
+    line-height: 1.5;
+}
+
+/* Навигация */
+header {
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #c26e3c;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #4a3b2f;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #c26e3c;
+}
+
+/* Секции */
+section {
+    padding: 60px 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+h2 {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 40px;
+    color: #c26e3c;
+}
+
+h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #c26e3c;
+}
+
+/* Герой */
+.hero {
+    background: #f3e5d5;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h1 {
+    font-size: 44px;
+    color: #5a3a28;
+}
+
+.hero p {
+    font-size: 18px;
+    margin: 15px 0 25px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    background: #c26e3c;
+    color: white;
+    padding: 12px 32px;
+    border: none;
+    border-radius: 40px;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background: #9e562c;
+}
+
+.btn-block {
+    width: 100%;
+    text-align: center;
+}
+
+/* Меню - карточки */
+.menu-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.menu-card {
+    background: white;
+    border-radius: 20px;
+    width: 280px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.dish-title {
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.price {
+    color: #c26e3c;
+    font-weight: bold;
+}
+
+.desc {
+    font-size: 13px;
+    color: #777;
+}
+
+/* Галерея интерьера */
+.gallery-section {
+    background: #f9f0e6;
+}
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.gallery-item {
+    width: 260px;
+    height: 200px;
+    border-radius: 20px;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.gallery-item:hover {
+    transform: scale(1.02);
+}
+
+/* Контакты + бронь (две колонки) */
+.contact-booking {
+    background: #fff;
+}
+
+.two-columns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-between;
+}
+
+.info {
+    flex: 1;
+    min-width: 250px;
+    background: #fef3e9;
+    padding: 30px;
+    border-radius: 28px;
+}
+
+.info p {
+    margin: 12px 0;
+    font-size: 16px;
+}
+
+.booking-form {
+    flex: 1;
+    min-width: 280px;
+    background: #fffaf5;
+    padding: 30px;
+    border-radius: 28px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border: 1px solid #f0e2d4;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+textarea {
+    border-radius: 20px;
+    resize: vertical;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #c26e3c;
+}
+
+.success {
+    background: #d4edda;
+    color: #155724;
+    padding: 12px;
+    border-radius: 30px;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.error-msg {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 12px;
+    border-radius: 30px;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+footer {
+    background: #2c241e;
+    color: #ccc;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* Адаптив */
+@media (max-width: 750px) {
+    .nav-container {
+        flex-direction: column;
+    }
+    
+    .two-columns {
+        flex-direction: column;
+    }
+    
+    .hero h1 {
+        font-size: 32px;
+    }
+    
+    h2 {
+        font-size: 28px;
+    }
+    
+    section {
+        padding: 40px 20px;
+    }
+}
